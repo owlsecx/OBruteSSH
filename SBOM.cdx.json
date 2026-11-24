@@ -71,7 +71,7 @@
       "scope": "required",
       "version": "5.0.0",
       "purl": "pkg:pypi/paramiko@5.0.0",
-      "description": "LGPL يسمح بالاستخدام المغلق لكن يشترط تمكين المستخدم من استبدال المكتبة - الدمج الساكن إشكالي. بديل: استدعِ ssh/sshpass"
+      "description": "SSH client library"
     },
     {
       "type": "library",
@@ -136,11 +136,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -149,11 +149,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -162,11 +162,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -175,11 +175,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -188,11 +188,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -201,11 +201,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -214,11 +214,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -227,11 +227,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -240,11 +240,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -253,11 +253,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -266,11 +266,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -279,11 +279,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -292,11 +292,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -305,11 +305,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -318,11 +318,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -331,11 +331,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -344,11 +344,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -357,11 +357,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -370,11 +370,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -383,11 +383,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -396,11 +396,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -409,11 +409,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -422,11 +422,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -435,11 +435,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -448,11 +448,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -461,11 +461,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -474,11 +474,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -487,11 +487,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -500,11 +500,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -513,11 +513,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -526,11 +526,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -539,11 +539,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -552,11 +552,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -565,11 +565,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -578,11 +578,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -591,11 +591,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -604,11 +604,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -617,11 +617,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -630,11 +630,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -643,11 +643,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -656,11 +656,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -669,11 +669,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -682,11 +682,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -695,11 +695,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -708,11 +708,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -721,11 +721,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -734,11 +734,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -747,11 +747,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -760,11 +760,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -773,11 +773,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -786,11 +786,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -799,11 +799,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -812,11 +812,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "library",
@@ -825,11 +825,11 @@
       "licenses": [
         {
           "license": {
-            "name": "انظر حزمة Debian الأصلية"
+            "name": "See the corresponding Debian source package"
           }
         }
       ],
-      "description": "مكتبة مشتركة من نظام Debian، مدمجة بواسطة PyInstaller"
+      "description": "Shared library from Debian, bundled by PyInstaller"
     },
     {
       "type": "platform",
@@ -842,7 +842,7 @@
           }
         }
       ],
-      "description": "مفسّر Python مدمج بواسطة PyInstaller"
+      "description": "Python interpreter bundled by PyInstaller"
     }
   ]
 }

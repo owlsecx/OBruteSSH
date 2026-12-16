@@ -44,7 +44,6 @@ OBruteSSH is an SSH credential-audit suite for authorised security testing, offe
 
 ```bash
 ./OBruteSSH
-./OBruteSSH --help
 ```
 
 ---

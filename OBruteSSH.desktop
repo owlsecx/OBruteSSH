@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=OBruteSSH
+GenericName=SSH Credential Audit Suite
+Comment=OBruteSSH v1.0 — authorised SSH credential audit (wordlist, key, stuffing)
+Exec=/usr/bin/OBruteSSH
+Icon=/usr/share/icons/Owl.png
+Terminal=false
+Categories=OAttack;
+Keywords=ssh;bruteforce;credential;paramiko;audit;owl;
+X-OWL-Version=1.0
+StartupNotify=true

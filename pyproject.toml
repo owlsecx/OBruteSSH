@@ -8,7 +8,7 @@ version = "1.0"
 description = "SSH credential audit suite — wordlist, single-credential, key-based and credential-stuffing modes for authorised testing, with adaptive threading, rate limiting, CIDR/range expansion, banner fingerprinting, a post-auth command runner and CSV/JSON/TXT/HTML export"
 readme = "README.md"
 requires-python = ">=3.8"
-license = { text = "GPL-3.0" }
+license = { text = "GPL-3.0-only" }
 authors = [{ name = "khaled.s.haddad" }]
 keywords = ["ssh", "credential-audit", "paramiko", "authorised-testing", "owlsec"]
 classifiers = [

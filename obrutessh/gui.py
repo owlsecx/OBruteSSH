@@ -9,6 +9,15 @@ from .ssh_engine import SSHEngine
 #  MAIN GUI
 # ══════════════════════════════════════════════════════════════════════════════
 
+def _report_rows(rows):
+    """Redact only copies destined for disk."""
+    for row in rows:
+        if row.get("cmd_output"):
+            row = {**row, "cmd_output": {}}
+        yield {key: "[REDACTED]" if value and key in ("password", "key_file", "error") else value
+               for key, value in row.items()}
+
+
 class OBruteSSHGUI(tk.Tk):
 
     def __init__(self):
@@ -1429,7 +1438,7 @@ class OBruteSSHGUI(tk.Tk):
         with open(fn, "w", newline="", encoding="utf-8") as f:
             w = csv.DictWriter(f, fieldnames=fields)
             w.writeheader()
-            for r in self._results:
+            for r in _report_rows(self._results):
                 w.writerow({k: r.get(k,"") for k in fields})
         self._set_status(f"CSV → {fn}", GR)
         self._log(f"[+] CSV exported: {fn}", GR)
@@ -1450,7 +1459,7 @@ class OBruteSSHGUI(tk.Tk):
                 "success": self._success, "failed": self._failed,
                 "skipped": self._skipped,
             },
-            "results": self._results,
+            "results": list(_report_rows(self._results)),
         }
         Path(fn).write_text(
             json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
@@ -1473,14 +1482,14 @@ class OBruteSSHGUI(tk.Tk):
             f"Skipped: {self._skipped}", "",
             "── SUCCESSFUL LOGINS ─────────────────────────────────────────",
         ]
-        for r in self._results:
+        for r in _report_rows(self._results):
             if r["status"] == "SUCCESS":
                 pk = r.get("key_file") or r.get("password","")
                 lines.append(
                     f"  {r['host']}:{r['port']}  {r['username']}  {pk}  "
                     f"[{r.get('fingerprint','')}]  [{r['ts'][:19]}]")
         lines += ["", "── ALL RESULTS ────────────────────────────────────────────────"]
-        for r in self._results:
+        for r in _report_rows(self._results):
             pk = r.get("key_file") or r.get("password","")
             lines.append(
                 f"  [{r['status']:<8}]  {r['host']}:{r['port']}  "
@@ -1502,7 +1511,7 @@ class OBruteSSHGUI(tk.Tk):
 
         rows_all = ""
         rows_suc = ""
-        for r in self._results:
+        for r in _report_rows(self._results):
             pk  = esc(r.get("key_file") or r.get("password",""))
             cls = {"SUCCESS":"suc","SKIPPED":"ski"}.get(r["status"],"fail")
             td  = lambda v: f"<td>{esc(v)}</td>"
@@ -1574,8 +1583,8 @@ class OBruteSSHGUI(tk.Tk):
 
 
     def _exp_creds(self):
-        """Export successful logins as host:port:user:pass (or key path)."""
-        hits = [r for r in self._results if r.get("status") == "SUCCESS"]
+        """Export successful logins with secrets redacted."""
+        hits = [r for r in _report_rows(self._results) if r.get("status") == "SUCCESS"]
         if not hits:
             messagebox.showinfo(TOOL_NAME, "No successful logins yet."); return
         fn = filedialog.asksaveasfilename(
